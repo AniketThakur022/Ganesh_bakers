@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <circle cx="32" cy="32" r="30" fill="#1c110b" stroke="#e2a63f" stroke-width="3"/>
+  <path d="M32 8c-2.600 2.700-2.600 6 0 8.700 2.600-2.700 2.600-6 0-8.700z" fill="#f6d48f"/>
+  <text x="32" y="42" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="21" fill="#f6d48f">NGB</text>
+</svg>

@@ -1,0 +1,648 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>New Ganesh Bakers — Premium Indian Cookies, Rusk &amp; Bakery Exports | Since 1990</title>
+  <meta name="description" content="New Ganesh Bakers, Indore — manufacturers of premium cookies, rusk, tea cakes, khari, breads and namkeen since 1990. 100% vegetarian, ISO 22000 certified and export-ready. Enquire on WhatsApp.">
+  <meta name="theme-color" content="#1c110b">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="New Ganesh Bakers — Baked in the heart of India. Ready for the world.">
+  <meta property="og:description" content="Premium cookies, rusk, cakes and savouries. 100% vegetarian, ISO 22000 certified, export-ready.">
+  <meta property="og:image" content="assets/img/store-packs.webp">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+
+  <link rel="preload" as="font" type="font/woff2" href="assets/fonts/fraunces-latin.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="assets/fonts/fraunces-italic-latin.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="assets/fonts/dm-sans-latin.woff2" crossorigin>
+  <link rel="preload" as="image" href="assets/img/flour-dust.webp">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Bakery",
+    "name": "New Ganesh Bakers",
+    "description": "Manufacturers of cookies, rusk, cakes, khari, breads and namkeen. 100% vegetarian, export-ready.",
+    "foundingDate": "1990",
+    "image": "assets/img/store-packs.webp",
+    "telephone": "+919575159847",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "No. 30, Behind Sadhu Vaswani Garden, Sarvoday Nagar, Sindhi Colony",
+      "addressLocality": "Indore",
+      "addressRegion": "Madhya Pradesh",
+      "postalCode": "452001",
+      "addressCountry": "IN"
+    },
+    "geo": { "@type": "GeoCoordinates", "latitude": 22.701546, "longitude": 75.867353 },
+    "openingHoursSpecification": [{
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+      "opens": "10:00", "closes": "23:00"
+    }]
+  }
+  </script>
+</head>
+<body>
+
+<!-- Ambient motion layer: drifting flour & gold dust behind all content -->
+<canvas id="dust" aria-hidden="true"></canvas>
+
+<!-- SVG icon sprite -->
+<svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true">
+  <defs>
+    <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-arrow-ur" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M8 7h9v9"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7.5 3v5.5c0 4.6-3.1 8-7.5 9.5-4.4-1.500-7.5-4.900-7.500-9.500V6z"/><path d="M8.800 12.200l2.300 2.300 4.200-4.600"/></symbol>
+    <symbol id="i-box" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3.500 7.500L12 3l8.500 4.500v9L12 21l-8.500-4.500z"/><path d="M3.500 7.500L12 12l8.500-4.500M12 12v9M7.700 5.300l8.500 4.500"/></symbol>
+    <symbol id="i-tag" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12.500V4h8.500l9 9-8.500 8.500z"/><circle cx="7.600" cy="8.600" r="1.500"/></symbol>
+    <symbol id="i-layers" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l9 4.800-9 4.800-9-4.800z"/><path d="M3 12.200l9 4.800 9-4.800M3 16.400l9 4.800 9-4.800"/></symbol>
+    <symbol id="i-doc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h8.500L19 7.500V21H6z"/><path d="M14 3v5h5M9 12.500h7M9 16h7"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.800 2.600 4.200 5.600 4.200 9s-1.400 6.400-4.200 9c-2.800-2.600-4.200-5.600-4.200-9S9.200 5.600 12 3z"/></symbol>
+    <symbol id="i-gift" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11h16v10H4zM3 7h18v4H3zM12 7v14"/><path d="M12 7c-1.200-3-5.500-3.600-5.500-1.200C6.500 7.300 9.500 7 12 7zm0 0c1.200-3 5.500-3.600 5.500-1.200C17.500 7.300 14.500 7 12 7z"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.200 7-11.500A7 7 0 005 9.500C5 14.800 12 21 12 21z"/><circle cx="12" cy="9.500" r="2.600"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5.300l3.400 2"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.500l4.500 4.500L19 7.500"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.800" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-wheat" viewBox="0 0 60 200" fill="none" stroke="currentColor" stroke-width="1.300" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M30 200C30 150 30 110 30 22"/>
+      <path d="M30 22C24 14 26 4 30 0c4 4 6 14 0 22z"/>
+      <path d="M30 44C18 40 14 28 16 22c10 4 14 12 14 22zM30 60C18 56 14 44 16 38c10 4 14 12 14 22zM30 76C18 72 14 60 16 54c10 4 14 12 14 22zM30 92C18 88 14 76 16 70c10 4 14 12 14 22zM30 108C18 104 14 92 16 86c10 4 14 12 14 22zM30 124c-12-4-16-16-14-22 10 4 14 12 14 22z"/>
+      <path d="M30 44c12-4 16-16 14-22-10 4-14 12-14 22zM30 60c12-4 16-16 14-22-10 4-14 12-14 22zM30 76c12-4 16-16 14-22-10 4-14 12-14 22zM30 92c12-4 16-16 14-22-10 4-14 12-14 22zM30 108c12-4 16-16 14-22-10 4-14 12-14 22zM30 124c12-4 16-16 14-22-10 4-14 12-14 22z"/>
+    </symbol>
+    <symbol id="i-cookie" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.400" stroke-linecap="round"><circle cx="24" cy="24" r="18"/><circle cx="17" cy="18" r="2"/><circle cx="28" cy="15" r="1.600"/><circle cx="31" cy="26" r="2.200"/><circle cx="20" cy="30" r="1.800"/><circle cx="27" cy="34" r="1.400"/></symbol>
+    <symbol id="i-cupcake" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.400" stroke-linecap="round" stroke-linejoin="round"><path d="M12 24h24l-3 16H15z"/><path d="M11 24c0-5 4-7 6-7 0-5 4-8 7-8s7 3 7 8c2 0 6 2 6 7"/><path d="M19 24l1.500 16M24 24v16M29 24l-1.500 16"/></symbol>
+    <symbol id="i-loaf" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.400" stroke-linecap="round" stroke-linejoin="round"><path d="M8 26c0-8 7-13 16-13s16 5 16 13c0 2-1 3-3 3v8H11v-8c-2 0-3-1-3-3z"/><path d="M17 18l3 6M24 16v7M31 18l-3 6"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.400" stroke-linejoin="round"><path d="M24 6l3.500 14.500L42 24l-14.500 3.500L24 42l-3.500-14.500L6 24l14.500-3.500z"/></symbol>
+    <symbol id="i-biscuit" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.400" stroke-linecap="round"><rect x="9" y="9" width="30" height="30" rx="8"/><circle cx="18" cy="18" r="1.300"/><circle cx="30" cy="18" r="1.300"/><circle cx="24" cy="24" r="1.300"/><circle cx="18" cy="30" r="1.300"/><circle cx="30" cy="30" r="1.300"/></symbol>
+    <symbol id="i-logo" viewBox="0 0 64 64">
+      <circle cx="32" cy="32" r="30" fill="#1c110b" stroke="#e2a63f" stroke-width="2"/>
+      <circle cx="32" cy="32" r="24.500" fill="none" stroke="#e2a63f" stroke-opacity=".5" stroke-width=".8" stroke-dasharray="1.500 3"/>
+      <path d="M32 9.500c-2.200 2.300-2.200 5 0 7.300 2.200-2.300 2.200-5 0-7.300z" fill="#f6d48f"/>
+      <text x="32" y="38" text-anchor="middle" font-family="Fraunces, Georgia, serif" font-weight="700" font-size="17" fill="#f6d48f" letter-spacing=".5">NGB</text>
+      <text x="32" y="48" text-anchor="middle" font-family="'DM Sans', Arial, sans-serif" font-weight="700" font-size="4.800" fill="#e2a63f" letter-spacing="1.300">RICH BITE</text>
+    </symbol>
+  </defs>
+</svg>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header" id="top">
+  <div class="wrap site-header__in">
+    <a class="brand" href="#home" aria-label="New Ganesh Bakers — home">
+      <svg class="brand__mark" aria-hidden="true"><use href="#i-logo"/></svg>
+      <span class="brand__word"><i>New</i> <b>Ganesh</b> <span>Bakers</span></span>
+    </a>
+    <nav class="nav" id="nav" aria-label="Primary">
+      <a href="#about">Our Story</a>
+      <a href="#products">Products</a>
+      <a href="#export">Export</a>
+      <a href="#quality">Quality</a>
+      <a href="#store">Store</a>
+      <a href="#faq">FAQ</a>
+      <a class="btn btn--gold btn--sm nav__cta" href="#contact">Get a Quote</a>
+    </nav>
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="nav"><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="home">
+  <div class="hero__bg" aria-hidden="true">
+    <span class="glow glow--a"></span>
+    <span class="glow glow--b"></span>
+    <span class="glow glow--c"></span>
+    <svg class="wheat wheat--1"><use href="#i-wheat"/></svg>
+    <svg class="wheat wheat--2"><use href="#i-wheat"/></svg>
+    <svg class="wheat wheat--3"><use href="#i-wheat"/></svg>
+    <svg class="floaty floaty--1"><use href="#i-cookie"/></svg>
+    <svg class="floaty floaty--2"><use href="#i-cupcake"/></svg>
+    <svg class="floaty floaty--3"><use href="#i-loaf"/></svg>
+    <svg class="floaty floaty--4"><use href="#i-spark"/></svg>
+    <svg class="floaty floaty--5"><use href="#i-biscuit"/></svg>
+    <svg class="floaty floaty--6"><use href="#i-spark"/></svg>
+  </div>
+
+  <div class="wrap hero__grid">
+    <div class="hero__copy">
+      <p class="eyebrow eyebrow--light hero__eyebrow">Since 1990 &nbsp;·&nbsp; Indore, India</p>
+      <h1 class="hero__title">
+        <span class="line"><span>Baked in the</span></span>
+        <span class="line"><span>heart of India.</span></span>
+        <span class="line"><span><em>Ready for the world.</em></span></span>
+      </h1>
+      <p class="hero__lead">New Ganesh Bakers crafts premium cookies, rusk, tea cakes and savouries — 100% vegetarian, ISO 22000 certified and packed to travel. Now partnering with importers, distributors and retailers worldwide.</p>
+      <div class="hero__cta">
+        <a class="btn btn--wa" href="https://wa.me/919575159847" target="_blank" rel="noopener" data-wa="Hello New Ganesh Bakers, I would like to enquire about your bakery products for export.">
+          <svg aria-hidden="true"><use href="#i-wa"/></svg>Enquire on WhatsApp
+        </a>
+        <a class="btn btn--ghost" href="#products">Explore our range <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      </div>
+      <ul class="hero__trust">
+        <li><span class="veg-mark" aria-hidden="true"></span>100% Vegetarian</li>
+        <li><svg aria-hidden="true"><use href="#i-shield"/></svg>ISO 22000 Certified</li>
+        <li><svg aria-hidden="true"><use href="#i-box"/></svg>Export-ready packs</li>
+      </ul>
+    </div>
+
+    <div class="hero__visual" id="heroVisual">
+      <div class="arch-outline" aria-hidden="true"></div>
+      <div class="arch">
+        <img src="assets/img/flour-dust.webp" width="1400" height="1750" alt="Baker dusting flour over a freshly baked loaf" fetchpriority="high">
+      </div>
+      <figure class="chip-card chip-card--a" data-depth="18">
+        <img src="assets/img/kesar-pista-stack.webp" width="1300" height="867" alt="Stack of pistachio cookies">
+        <figcaption><strong>Kesar Pista Cookies</strong><span>Signature bake</span></figcaption>
+      </figure>
+      <div class="chip-card chip-card--b" data-depth="-14">
+        <span class="veg-mark" aria-hidden="true"></span>
+        <p><strong>100% Veg</strong><span>Egg-free recipes</span></p>
+      </div>
+      <div class="badge-rotate" data-depth="10" aria-hidden="true">
+        <svg class="badge-rotate__ring" viewBox="0 0 120 120">
+          <defs><path id="badgeCircle" d="M60,60 m-45,0 a45,45 0 1,1 90,0 a45,45 0 1,1 -90,0"/></defs>
+          <text><textPath href="#badgeCircle" textLength="278">SINCE 1990 ✦ RICH BITE ✦ EXPORT QUALITY ✦</textPath></text>
+        </svg>
+        <svg class="badge-rotate__icon"><use href="#i-wheat"/></svg>
+      </div>
+    </div>
+  </div>
+
+  <a class="scroll-cue" href="#about" aria-label="Scroll to our story"><span></span>Scroll</a>
+</section>
+
+<!-- ============ TICKER ============ -->
+<section class="ticker" aria-label="What we make">
+  <div class="ticker__track">
+    <div class="ticker__group">
+      <span>Kesar Pista Cookies</span><i>✦</i><span>Cake Rusk</span><i>✦</i><span>Badam Stick</span><i>✦</i><span>Tea Cakes</span><i>✦</i><span>Khari</span><i>✦</i><span>Butter Ajwain</span><i>✦</i><span>Kaju Rusk</span><i>✦</i><span>Namkeen</span><i>✦</i><span>Private Label</span><i>✦</i>
+    </div>
+    <div class="ticker__group" aria-hidden="true">
+      <span>Kesar Pista Cookies</span><i>✦</i><span>Cake Rusk</span><i>✦</i><span>Badam Stick</span><i>✦</i><span>Tea Cakes</span><i>✦</i><span>Khari</span><i>✦</i><span>Butter Ajwain</span><i>✦</i><span>Kaju Rusk</span><i>✦</i><span>Namkeen</span><i>✦</i><span>Private Label</span><i>✦</i>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section class="section about" id="about">
+  <span class="blob blob--about" aria-hidden="true"></span>
+  <div class="wrap about__grid">
+    <div class="about__media">
+      <div class="about__img about__img--main" data-reveal="img">
+        <img src="assets/img/baker-hands.webp" width="1100" height="1650" loading="lazy" decoding="async" alt="Hands shaping dough on a floured table">
+      </div>
+      <div class="about__img about__img--sub" data-reveal="img" style="--d:180ms">
+        <img src="assets/img/store-packs.webp" width="1400" height="933" loading="lazy" decoding="async" alt="New Ganesh Bakers Kesar Pista and Badam Stick cookie boxes">
+      </div>
+      <div class="stamp" data-reveal style="--d:320ms" aria-hidden="true">
+        <span>Since</span><strong>1990</strong><span>Indore</span>
+      </div>
+    </div>
+
+    <div class="about__copy">
+      <p class="eyebrow" data-reveal>Our story</p>
+      <h2 class="h2" data-reveal style="--d:60ms">Three decades of <em>rich bites,</em> baked the Indore way.</h2>
+      <p class="lead" data-reveal style="--d:120ms">What began in 1990 as a neighbourhood bakery in Sindhi Colony has grown into one of Indore's best-loved names for cookies, rusk and tea-time bakes.</p>
+      <p data-reveal style="--d:160ms">Every batch still follows the recipes we started with — generous with nuts and saffron, slow baked for depth of flavour. Today those same recipes are produced under an ISO 22000 food-safety system and sealed in retail-ready packs, so the crunch that Indore grew up with can sit on shelves far beyond India.</p>
+      <ul class="ticks" data-reveal style="--d:200ms">
+        <li><svg aria-hidden="true"><use href="#i-check"/></svg>Family-run bakery with our own recipes</li>
+        <li><svg aria-hidden="true"><use href="#i-check"/></svg>100% vegetarian kitchen — every product, every day</li>
+        <li><svg aria-hidden="true"><use href="#i-check"/></svg>Branded packs and bulk formats for trade</li>
+      </ul>
+      <dl class="stats" data-reveal style="--d:260ms">
+        <div><dt><span data-count="35">35</span>+</dt><dd>Years of baking</dd></div>
+        <div><dt><span data-count="100">100</span>%</dt><dd>Vegetarian</dd></div>
+        <div><dt><span data-count="6">6</span></dt><dd>Product families</dd></div>
+        <div><dt class="stats__txt">ISO 22000</dt><dd>Certified food safety</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PRODUCTS ============ -->
+<section class="section section--paper range" id="products">
+  <div class="wrap">
+    <header class="section-head">
+      <p class="eyebrow" data-reveal>Our range</p>
+      <h2 class="h2" data-reveal style="--d:60ms">A full bakery range, <em>built for export shelves.</em></h2>
+      <p class="lead" data-reveal style="--d:120ms">Six product families, one standard of quality. Choose from our branded retail packs or ask for bulk and private-label formats.</p>
+    </header>
+
+    <div class="cat-grid">
+      <a class="cat cat--5" data-reveal href="https://wa.me/919575159847" target="_blank" rel="noopener" data-wa="Hello New Ganesh Bakers, I am interested in your Cookies & Biscuits range. Please share the catalogue and price list.">
+        <img src="assets/img/cookies-rows.webp" width="1400" height="933" loading="lazy" decoding="async" alt="Rows of golden baked cookies">
+        <span class="cat__go" aria-hidden="true"><svg><use href="#i-arrow-ur"/></svg></span>
+        <div class="cat__body">
+          <span class="cat__no">01</span>
+          <h3>Cookies &amp; Biscuits</h3>
+          <p>Nut-rich, slow-baked cookies in classic Indian flavours.</p>
+          <ul class="cat__tags"><li>Kesar Pista</li><li>Badam Stick</li><li>Butter Ajwain</li><li>Fruit</li></ul>
+        </div>
+      </a>
+      <a class="cat cat--4" data-reveal style="--d:80ms" href="https://wa.me/919575159847" target="_blank" rel="noopener" data-wa="Hello New Ganesh Bakers, I am interested in your Rusk & Toast range. Please share the catalogue and price list.">
+        <img src="assets/img/rusk-chai.webp" width="1000" height="668" loading="lazy" decoding="async" alt="Golden rusk served with chai">
+        <span class="cat__go" aria-hidden="true"><svg><use href="#i-arrow-ur"/></svg></span>
+        <div class="cat__body">
+          <span class="cat__no">02</span>
+          <h3>Rusk &amp; Toast</h3>
+          <p>Twice-baked and made for dunking.</p>
+          <ul class="cat__tags"><li>Cake Rusk</li><li>Kaju Rusk</li><li>Toast</li></ul>
+        </div>
+      </a>
+      <a class="cat cat--3" data-reveal style="--d:160ms" href="https://wa.me/919575159847" target="_blank" rel="noopener" data-wa="Hello New Ganesh Bakers, I am interested in your Cakes & Muffins range. Please share the catalogue and price list.">
+        <img src="assets/img/loaf-cake-glazed.webp" width="1000" height="1500" loading="lazy" decoding="async" alt="Sliced glazed loaf cake">
+        <span class="cat__go" aria-hidden="true"><svg><use href="#i-arrow-ur"/></svg></span>
+        <div class="cat__body">
+          <span class="cat__no">03</span>
+          <h3>Cakes &amp; Muffins</h3>
+          <p>Soft, even-crumbed tea cakes.</p>
+          <ul class="cat__tags"><li>Tea Cakes</li><li>Muffins</li></ul>
+        </div>
+      </a>
+      <a class="cat cat--3" data-reveal href="https://wa.me/919575159847" target="_blank" rel="noopener" data-wa="Hello New Ganesh Bakers, I am interested in your Khari & Puffs range. Please share the catalogue and price list.">
+        <img src="assets/img/khari-puff.webp" width="1000" height="1499" loading="lazy" decoding="async" alt="Flaky puff pastry squares">
+        <span class="cat__go" aria-hidden="true"><svg><use href="#i-arrow-ur"/></svg></span>
+        <div class="cat__body">
+          <span class="cat__no">04</span>
+          <h3>Khari &amp; Puffs</h3>
+          <p>Crisp, buttery layers.</p>
+          <ul class="cat__tags"><li>Khari</li><li>Big Heart</li></ul>
+        </div>
+      </a>
+      <a class="cat cat--4" data-reveal style="--d:80ms" href="https://wa.me/919575159847" target="_blank" rel="noopener" data-wa="Hello New Ganesh Bakers, I am interested in your Breads & Buns range. Please share the catalogue and price list.">
+        <img src="assets/img/bread-wheat.webp" width="1000" height="665" loading="lazy" decoding="async" alt="Rustic bread loaves with wheat">
+        <span class="cat__go" aria-hidden="true"><svg><use href="#i-arrow-ur"/></svg></span>
+        <div class="cat__body">
+          <span class="cat__no">05</span>
+          <h3>Breads &amp; Buns</h3>
+          <p>Daily-fresh loaves and buns for local trade.</p>
+          <ul class="cat__tags"><li>Sandwich Bread</li><li>Buns</li><li>Pav</li></ul>
+        </div>
+      </a>
+      <a class="cat cat--5" data-reveal style="--d:160ms" href="https://wa.me/919575159847" target="_blank" rel="noopener" data-wa="Hello New Ganesh Bakers, I am interested in your Namkeen & Savouries range. Please share the catalogue and price list.">
+        <img src="assets/img/namkeen.webp" width="1000" height="1000" loading="lazy" decoding="async" alt="Bowl of crunchy savoury namkeen sticks">
+        <span class="cat__go" aria-hidden="true"><svg><use href="#i-arrow-ur"/></svg></span>
+        <div class="cat__body">
+          <span class="cat__no">06</span>
+          <h3>Namkeen &amp; Savouries</h3>
+          <p>Crisp Indian savoury snacks with the spice of Indore.</p>
+          <ul class="cat__tags"><li>Sev</li><li>Mixtures</li><li>Savoury Sticks</li></ul>
+        </div>
+      </a>
+    </div>
+
+    <div class="sig">
+      <div class="sig__head">
+        <div>
+          <p class="eyebrow" data-reveal>Signature bakes</p>
+          <h3 class="h3" data-reveal style="--d:60ms">The boxes our customers <em>come back for.</em></h3>
+        </div>
+        <div class="sig__nav" data-reveal style="--d:120ms">
+          <button type="button" class="round-btn" id="sigPrev" aria-label="Previous products"><svg style="transform:rotate(180deg)"><use href="#i-arrow"/></svg></button>
+          <button type="button" class="round-btn" id="sigNext" aria-label="Next products"><svg><use href="#i-arrow"/></svg></button>
+        </div>
+      </div>
+
+      <div class="sig__track" id="sigTrack" tabindex="0" aria-label="Signature products">
+        <article class="sig-card">
+          <div class="sig-card__img"><img src="assets/img/kesar-pista.webp" width="1000" height="667" loading="lazy" decoding="async" alt="Pistachio cookies"><span class="pill">Signature</span></div>
+          <div class="sig-card__body"><h4>Kesar Pista Cookies</h4><p>Saffron-scented and studded with pistachio. Our most-gifted box.</p></div>
+        </article>
+        <article class="sig-card">
+          <div class="sig-card__img"><img src="assets/img/badam-stick.webp" width="1000" height="1500" loading="lazy" decoding="async" alt="Almond biscuit sticks"><span class="pill">Bestseller</span></div>
+          <div class="sig-card__body"><h4>Badam Stick Cookies</h4><p>Crisp almond batons with a slow-baked, nutty finish.</p></div>
+        </article>
+        <article class="sig-card">
+          <div class="sig-card__img"><img src="assets/img/butter-biscuit.webp" width="1000" height="976" loading="lazy" decoding="async" alt="Stack of butter biscuits"></div>
+          <div class="sig-card__body"><h4>Butter Ajwain Cookies</h4><p>Savoury-sweet shortbread lifted with carom seed.</p></div>
+        </article>
+        <article class="sig-card">
+          <div class="sig-card__img"><img src="assets/img/rusk-chai-dark.webp" width="1100" height="1648" loading="lazy" decoding="async" alt="Cake rusk with chai"><span class="pill">Tea-time classic</span></div>
+          <div class="sig-card__body"><h4>Cake Rusk</h4><p>Twice-baked sponge, golden and made for dunking.</p></div>
+        </article>
+        <article class="sig-card">
+          <div class="sig-card__img"><img src="assets/img/fruit-biscotti.webp" width="1000" height="667" loading="lazy" decoding="async" alt="Fruit-studded biscuits"></div>
+          <div class="sig-card__body"><h4>Fruit Cookies</h4><p>Buttery biscuits jewelled with candied fruit.</p></div>
+        </article>
+        <article class="sig-card">
+          <div class="sig-card__img"><img src="assets/img/rusk-bowl.webp" width="1000" height="1333" loading="lazy" decoding="async" alt="Bowl of crunchy rusk"></div>
+          <div class="sig-card__body"><h4>Kaju Rusk</h4><p>Light, crunchy rusk enriched with cashew.</p></div>
+        </article>
+        <article class="sig-card">
+          <div class="sig-card__img"><img src="assets/img/heart-palmier.webp" width="1100" height="1375" loading="lazy" decoding="async" alt="Heart-shaped flaky biscuits"><span class="pill">Sweet &amp; salty</span></div>
+          <div class="sig-card__body"><h4>Big Heart</h4><p>Heart-shaped flaky layers, crisp to the last bite.</p></div>
+        </article>
+        <article class="sig-card">
+          <div class="sig-card__img"><img src="assets/img/tea-cake.webp" width="1000" height="562" loading="lazy" decoding="async" alt="Golden tea cake loaf"></div>
+          <div class="sig-card__body"><h4>Tea Cake</h4><p>Soft, golden loaf cakes for every table.</p></div>
+        </article>
+      </div>
+      <p class="fineprint">Product images are representative. Ask for our catalogue for actual pack shots, sizes and specifications.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ EXPORT ============ -->
+<section class="section section--dark export" id="export">
+  <div class="export__bg" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="export__top">
+      <div class="export__copy">
+        <p class="eyebrow eyebrow--light" data-reveal>Export</p>
+        <h2 class="h2" data-reveal style="--d:60ms">From Indore <em>to every time zone.</em></h2>
+        <p class="lead" data-reveal style="--d:120ms">We are opening our order book to importers, distributors, supermarkets and gifting brands worldwide. Tell us your market and we will tailor the range, the packaging and the paperwork to fit.</p>
+        <p class="export__label" data-reveal style="--d:160ms">Markets we are ready to serve</p>
+        <ul class="regions" data-reveal style="--d:200ms">
+          <li>Middle East</li><li>UK &amp; Europe</li><li>North America</li><li>South-East Asia</li><li>Australia &amp; NZ</li><li>Africa</li>
+        </ul>
+        <a class="btn btn--wa" data-reveal style="--d:260ms" href="https://wa.me/919575159847" target="_blank" rel="noopener" data-wa="Hello New Ganesh Bakers, I am an importer/distributor and would like to discuss export supply. My country: ">
+          <svg aria-hidden="true"><use href="#i-wa"/></svg>Start an export enquiry
+        </a>
+      </div>
+
+      <div class="globe" data-reveal style="--d:120ms">
+        <canvas id="globe" role="img" aria-label="Animated globe showing shipping routes from Indore, India to markets around the world"></canvas>
+        <span class="globe__hint" aria-hidden="true">Drag to explore</span>
+      </div>
+    </div>
+
+    <div class="feat-grid">
+      <article class="feat" data-reveal>
+        <div class="feat__icon"><svg aria-hidden="true"><use href="#i-box"/></svg></div>
+        <h3>Export-grade packaging</h3>
+        <p>Sealed inner packs and sturdy master cartons, designed to protect crunch and freshness through long transit.</p>
+      </article>
+      <article class="feat" data-reveal style="--d:80ms">
+        <div class="feat__icon"><svg aria-hidden="true"><use href="#i-tag"/></svg></div>
+        <h3>Private label &amp; OEM</h3>
+        <p>Your brand, our bakery. We pack our recipes under your label, in the pack sizes your market prefers.</p>
+      </article>
+      <article class="feat" data-reveal style="--d:160ms">
+        <div class="feat__icon"><svg aria-hidden="true"><use href="#i-layers"/></svg></div>
+        <h3>Flexible order sizes</h3>
+        <p>Start with a trial shipment and scale up. Mix several products in one order to test what sells.</p>
+      </article>
+      <article class="feat" data-reveal>
+        <div class="feat__icon"><svg aria-hidden="true"><use href="#i-globe"/></svg></div>
+        <h3>Market-fit labelling</h3>
+        <p>Ingredient, allergen and nutrition labels adapted to the language and rules of your destination.</p>
+      </article>
+      <article class="feat" data-reveal style="--d:80ms">
+        <div class="feat__icon"><svg aria-hidden="true"><use href="#i-doc"/></svg></div>
+        <h3>Paperwork support</h3>
+        <p>We work with you and your freight partner on the shipping and food-safety documents your market requires.</p>
+      </article>
+      <article class="feat" data-reveal style="--d:160ms">
+        <div class="feat__icon"><svg aria-hidden="true"><use href="#i-gift"/></svg></div>
+        <h3>Samples first</h3>
+        <p>Taste before you commit. Sample kits can be arranged for serious trade buyers.</p>
+      </article>
+    </div>
+
+    <div class="steps">
+      <h3 class="h3" data-reveal>How we work <em>with buyers</em></h3>
+      <ol class="steps__list">
+        <li data-reveal><span class="steps__n">1</span><h4>Enquire</h4><p>Message us on WhatsApp with your market and product interest.</p></li>
+        <li data-reveal style="--d:90ms"><span class="steps__n">2</span><h4>Catalogue &amp; quote</h4><p>We share the range, pack options and a quotation.</p></li>
+        <li data-reveal style="--d:180ms"><span class="steps__n">3</span><h4>Samples</h4><p>Approve taste, packaging and labels with a sample kit.</p></li>
+        <li data-reveal style="--d:270ms"><span class="steps__n">4</span><h4>Production</h4><p>Your order is freshly baked, sealed and packed.</p></li>
+        <li data-reveal style="--d:360ms"><span class="steps__n">5</span><h4>Dispatch</h4><p>Goods leave for your port by sea or air.</p></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- ============ QUALITY ============ -->
+<section class="section quality" id="quality">
+  <div class="wrap quality__grid">
+    <div class="quality__media">
+      <div class="quality__img quality__img--a" data-reveal="img">
+        <img src="assets/img/production.webp" width="1400" height="1051" loading="lazy" decoding="async" alt="Trays of biscuits on a stainless-steel production line">
+      </div>
+      <div class="quality__img quality__img--b" data-reveal="img" style="--d:160ms">
+        <img src="assets/img/bakery-racks.webp" width="1400" height="788" loading="lazy" decoding="async" alt="Racks of freshly baked goods cooling">
+      </div>
+      <div class="certs" data-reveal style="--d:240ms">
+        <div class="cert">
+          <svg aria-hidden="true"><use href="#i-shield"/></svg>
+          <p><strong>ISO 22000</strong><span>Food safety management</span></p>
+        </div>
+        <div class="cert">
+          <span class="veg-mark veg-mark--lg" aria-hidden="true"></span>
+          <p><strong>100% Vegetarian</strong><span>Green-mark products</span></p>
+        </div>
+      </div>
+    </div>
+
+    <div class="quality__copy">
+      <p class="eyebrow" data-reveal>Quality &amp; food safety</p>
+      <h2 class="h2" data-reveal style="--d:60ms">Quality you can taste. <em>Safety you can trust.</em></h2>
+      <p class="lead" data-reveal style="--d:120ms">Good baking is patience and discipline. From the flour that comes in to the sealed pack that goes out, every step follows a documented food-safety system.</p>
+      <ol class="process" id="process">
+        <li><h4>Careful sourcing</h4><p>Flour, nuts, saffron and spices come from trusted suppliers and are checked on arrival.</p></li>
+        <li><h4>Mixing &amp; shaping</h4><p>Doughs are prepared in controlled batches to our own time-tested recipes.</p></li>
+        <li><h4>Slow, even baking</h4><p>Baked at steady temperatures for the colour, crunch and aroma our customers expect.</p></li>
+        <li><h4>Cooling &amp; quality checks</h4><p>Every batch is cooled fully and inspected for texture, taste and appearance.</p></li>
+        <li><h4>Sealed packing</h4><p>Packed promptly into sealed, labelled packs to lock in freshness for the journey.</p></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CTA BAND ============ -->
+<section class="band">
+  <div class="band__bg" aria-hidden="true"><img src="assets/img/port-sunset.webp" width="1500" height="1000" loading="lazy" decoding="async" alt=""></div>
+  <div class="wrap band__in">
+    <p class="eyebrow eyebrow--light" data-reveal>Let's talk trade</p>
+    <h2 class="h2" data-reveal style="--d:60ms">Put Indore's favourite bakes <em>on your shelves.</em></h2>
+    <p class="lead" data-reveal style="--d:120ms">Share your country and product interest — we will reply with our catalogue, pack options and a quotation.</p>
+    <a class="btn btn--wa btn--lg" data-reveal style="--d:180ms" href="https://wa.me/919575159847" target="_blank" rel="noopener" data-wa="Hello New Ganesh Bakers, please share your product catalogue and export price list.">
+      <svg aria-hidden="true"><use href="#i-wa"/></svg>Request catalogue on WhatsApp
+    </a>
+  </div>
+</section>
+
+<!-- ============ STORE ============ -->
+<section class="section section--paper store" id="store">
+  <div class="wrap store__grid">
+    <div class="store__photos">
+      <figure class="polaroid polaroid--a" data-reveal>
+        <img src="assets/img/store-shelves.webp" width="1400" height="933" loading="lazy" decoding="async" alt="Shelves of cookies, rusk and bakery products at the New Ganesh Bakers store">
+        <figcaption>Our shelves, Sindhi Colony</figcaption>
+      </figure>
+      <figure class="polaroid polaroid--b" data-reveal style="--d:160ms">
+        <img src="assets/img/store-wall.webp" width="1400" height="933" loading="lazy" decoding="async" alt="Display wall of New Ganesh Bakers branded boxes">
+        <figcaption>Branded retail packs</figcaption>
+      </figure>
+    </div>
+
+    <div class="store__copy">
+      <p class="eyebrow" data-reveal>Flagship store</p>
+      <h2 class="h2" data-reveal style="--d:60ms">Where Indore comes <em>for tea-time.</em></h2>
+      <p class="lead" data-reveal style="--d:120ms">Visiting India? Step into our store in Sindhi Colony — taste the full range and see the packs for yourself.</p>
+      <ul class="info" data-reveal style="--d:180ms">
+        <li><svg aria-hidden="true"><use href="#i-pin"/></svg><div><strong>Address</strong><span>No. 30, Behind Sadhu Vaswani Garden, Sarvoday Nagar, Sindhi Colony, Indore – 452001, Madhya Pradesh, India</span></div></li>
+        <li><svg aria-hidden="true"><use href="#i-clock"/></svg><div><strong>Open every day</strong><span>10:00 am – 11:00 pm (IST)</span></div></li>
+        <li><svg aria-hidden="true"><use href="#i-wa"/></svg><div><strong>WhatsApp</strong><span><a href="https://wa.me/919575159847" target="_blank" rel="noopener" data-wa="Hello New Ganesh Bakers, I have a question.">+91 95751 59847</a></span></div></li>
+      </ul>
+      <div class="store__cta" data-reveal style="--d:240ms">
+        <a class="btn btn--dark" href="https://www.google.com/maps/search/?api=1&query=22.701546,75.867353" target="_blank" rel="noopener">Get directions <svg aria-hidden="true"><use href="#i-arrow-ur"/></svg></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="section faq" id="faq">
+  <div class="wrap faq__grid">
+    <header class="faq__head">
+      <p class="eyebrow" data-reveal>Good to know</p>
+      <h2 class="h2" data-reveal style="--d:60ms">Questions buyers <em>often ask.</em></h2>
+      <p class="lead" data-reveal style="--d:120ms">Can't see yours? Ask us directly — we usually reply within working hours.</p>
+      <a class="btn btn--wa" data-reveal style="--d:180ms" href="https://wa.me/919575159847" target="_blank" rel="noopener" data-wa="Hello New Ganesh Bakers, I have a question about your products.">
+        <svg aria-hidden="true"><use href="#i-wa"/></svg>Ask on WhatsApp
+      </a>
+    </header>
+    <div class="faq__list">
+      <details class="qa" data-reveal open>
+        <summary>Do you export outside India?<span class="qa__ic"><svg aria-hidden="true"><use href="#i-plus"/></svg></span></summary>
+        <div class="qa__a"><p>Yes — we are now taking export enquiries from importers, distributors and retailers. Tell us your destination country and we will confirm product availability, packaging and shipping options for that market.</p></div>
+      </details>
+      <details class="qa" data-reveal style="--d:60ms">
+        <summary>What is the minimum order quantity?<span class="qa__ic"><svg aria-hidden="true"><use href="#i-plus"/></svg></span></summary>
+        <div class="qa__a"><p>It depends on the product and pack size. We can start with trial quantities and mixed-product orders so you can test your market before scaling up. Message us for the current MOQ on the items you need.</p></div>
+      </details>
+      <details class="qa" data-reveal style="--d:120ms">
+        <summary>Do you offer private label or custom packaging?<span class="qa__ic"><svg aria-hidden="true"><use href="#i-plus"/></svg></span></summary>
+        <div class="qa__a"><p>Yes. We can pack our recipes under your brand, adjust pack sizes and adapt labels to your market's language and regulatory requirements.</p></div>
+      </details>
+      <details class="qa" data-reveal style="--d:180ms">
+        <summary>Are all your products vegetarian?<span class="qa__ic"><svg aria-hidden="true"><use href="#i-plus"/></svg></span></summary>
+        <div class="qa__a"><p>Every product we make is 100% vegetarian and carries the green vegetarian mark. Ingredient and allergen details for each product are available on request.</p></div>
+      </details>
+      <details class="qa" data-reveal style="--d:240ms">
+        <summary>Can I get samples before ordering?<span class="qa__ic"><svg aria-hidden="true"><use href="#i-plus"/></svg></span></summary>
+        <div class="qa__a"><p>Of course. Share your requirements on WhatsApp and we will arrange a sample kit of the products you are interested in.</p></div>
+      </details>
+      <details class="qa" data-reveal style="--d:300ms">
+        <summary>What is the shelf life of your products?<span class="qa__ic"><svg aria-hidden="true"><use href="#i-plus"/></svg></span></summary>
+        <div class="qa__a"><p>Shelf life varies by product — dry bakes such as cookies, rusk and khari travel best. We share the shelf life, storage conditions and specification sheet for each item along with your quotation.</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="section section--dark contact" id="contact">
+  <div class="contact__bg" aria-hidden="true">
+    <svg class="wheat wheat--c1"><use href="#i-wheat"/></svg>
+    <svg class="wheat wheat--c2"><use href="#i-wheat"/></svg>
+    <span class="glow glow--d"></span>
+  </div>
+  <div class="wrap contact__grid">
+    <div class="contact__copy">
+      <p class="eyebrow eyebrow--light" data-reveal>Enquiries</p>
+      <h2 class="h2" data-reveal style="--d:60ms">Tell us what you need. <em>We'll bake the rest.</em></h2>
+      <p class="lead" data-reveal style="--d:120ms">Fill in a few details and your enquiry opens in WhatsApp, ready to send — the fastest way to reach our team.</p>
+      <ul class="info info--light" data-reveal style="--d:180ms">
+        <li><svg aria-hidden="true"><use href="#i-wa"/></svg><div><strong>WhatsApp</strong><span><a href="https://wa.me/919575159847" target="_blank" rel="noopener" data-wa="Hello New Ganesh Bakers, I would like to make an enquiry.">+91 95751 59847</a></span></div></li>
+        <li><svg aria-hidden="true"><use href="#i-pin"/></svg><div><strong>Bakery &amp; store</strong><span>No. 30, Behind Sadhu Vaswani Garden, Sarvoday Nagar, Sindhi Colony, Indore – 452001, India</span></div></li>
+        <li><svg aria-hidden="true"><use href="#i-clock"/></svg><div><strong>Hours</strong><span>Every day, 10:00 am – 11:00 pm (IST)</span></div></li>
+      </ul>
+    </div>
+
+    <form class="form" id="enquiryForm" data-reveal style="--d:120ms" novalidate>
+      <h3 class="form__title">Send an enquiry</h3>
+      <div class="form__row">
+        <label class="field"><span>Your name *</span><input type="text" name="name" autocomplete="name" required placeholder="Full name"></label>
+        <label class="field"><span>Company</span><input type="text" name="company" autocomplete="organization" placeholder="Company / store name"></label>
+      </div>
+      <div class="form__row">
+        <label class="field"><span>Country *</span><input type="text" name="country" autocomplete="country-name" required placeholder="Where should we ship?"></label>
+        <label class="field"><span>I am a</span>
+          <select name="role">
+            <option>Importer / Distributor</option>
+            <option>Retailer / Supermarket</option>
+            <option>Private-label brand</option>
+            <option>Hotel / Café / Caterer</option>
+            <option>Individual customer</option>
+          </select>
+        </label>
+      </div>
+      <fieldset class="field field--chips">
+        <legend>Products of interest</legend>
+        <label><input type="checkbox" name="products" value="Cookies & Biscuits"><span>Cookies &amp; Biscuits</span></label>
+        <label><input type="checkbox" name="products" value="Rusk & Toast"><span>Rusk &amp; Toast</span></label>
+        <label><input type="checkbox" name="products" value="Cakes & Muffins"><span>Cakes &amp; Muffins</span></label>
+        <label><input type="checkbox" name="products" value="Khari & Puffs"><span>Khari &amp; Puffs</span></label>
+        <label><input type="checkbox" name="products" value="Breads & Buns"><span>Breads &amp; Buns</span></label>
+        <label><input type="checkbox" name="products" value="Namkeen & Savouries"><span>Namkeen</span></label>
+        <label><input type="checkbox" name="products" value="Private label"><span>Private label</span></label>
+      </fieldset>
+      <label class="field"><span>Message</span><textarea name="message" rows="3" placeholder="Quantities, pack sizes, timeline…"></textarea></label>
+      <p class="form__error" id="formError" role="alert" hidden>Please add your name and country so we can respond properly.</p>
+      <button class="btn btn--wa btn--block" type="submit"><svg aria-hidden="true"><use href="#i-wa"/></svg>Send enquiry on WhatsApp</button>
+      <p class="form__note">Opens WhatsApp with your message pre-filled. Nothing is sent until you press send.</p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="wrap footer__grid">
+    <div class="footer__brand">
+      <a class="brand" href="#home" aria-label="New Ganesh Bakers — home">
+        <svg class="brand__mark" aria-hidden="true"><use href="#i-logo"/></svg>
+        <span class="brand__word"><i>New</i> <b>Ganesh</b> <span>Bakers</span></span>
+      </a>
+      <p>Premium cookies, rusk, cakes and savouries from Indore, India. Baked with care since 1990.</p>
+      <div class="footer__marks">
+        <span><span class="veg-mark" aria-hidden="true"></span>100% Vegetarian</span>
+        <span><svg aria-hidden="true"><use href="#i-shield"/></svg>ISO 22000</span>
+      </div>
+    </div>
+    <nav class="footer__col" aria-label="Footer">
+      <h4>Explore</h4>
+      <a href="#about">Our Story</a>
+      <a href="#products">Products</a>
+      <a href="#export">Export</a>
+      <a href="#quality">Quality</a>
+    </nav>
+    <div class="footer__col">
+      <h4>Range</h4>
+      <a href="#products">Cookies &amp; Biscuits</a>
+      <a href="#products">Rusk &amp; Toast</a>
+      <a href="#products">Cakes &amp; Muffins</a>
+      <a href="#products">Khari &amp; Namkeen</a>
+    </div>
+    <div class="footer__col">
+      <h4>Contact</h4>
+      <a href="https://wa.me/919575159847" target="_blank" rel="noopener" data-wa="Hello New Ganesh Bakers, I would like to make an enquiry.">WhatsApp: +91 95751 59847</a>
+      <a href="https://www.google.com/maps/search/?api=1&query=22.701546,75.867353" target="_blank" rel="noopener">Sindhi Colony, Indore – 452001, India</a>
+      <span>Open daily, 10 am – 11 pm IST</span>
+    </div>
+  </div>
+  <div class="wrap footer__base">
+    <span>© <span id="year">2026</span> New Ganesh Bakers. All rights reserved.</span>
+    <a href="#top">Back to top ↑</a>
+  </div>
+</footer>
+
+<!-- Floating WhatsApp button -->
+<a class="wa-float" id="waFloat" href="https://wa.me/919575159847" target="_blank" rel="noopener" aria-label="Chat with New Ganesh Bakers on WhatsApp" data-wa="Hello New Ganesh Bakers, I would like to enquire about your bakery products.">
+  <span class="wa-float__label">Chat with us on WhatsApp</span>
+  <span class="wa-float__icon"><svg aria-hidden="true"><use href="#i-wa"/></svg></span>
+</a>
+
+<script src="assets/js/landmask.js" defer></script>
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>

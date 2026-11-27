@@ -1,0 +1,37 @@
+IMAGE SOURCES — New Ganesh Bakers website
+==========================================
+
+CLIENT'S OWN PHOTOS (from the bakery's Justdial listing, lightly colour-corrected)
+  store-packs.webp     Kesar Pista / Badam Stick cookie boxes
+  store-shelves.webp   Shop shelves
+  store-wall.webp      Branded box display wall
+
+STOCK PHOTOS (Unsplash — free for commercial use, no attribution required:
+https://unsplash.com/license). Each file maps to https://unsplash.com/photos/<id>
+  flour-dust.webp          photo-1635341814289-55cf1490024c
+  kesar-pista-stack.webp   photo-1603889386532-0b8ebbe217c0
+  kesar-pista.webp         photo-1603889386524-2dc2867a32b4
+  baker-hands.webp         photo-1652283321083-2cd00f323384
+  cookies-rows.webp        photo-1582385760710-4300982782c1
+  rusk-chai.webp           photo-1683533699004-7f6b9e5a073f
+  rusk-chai-dark.webp      photo-1683533698971-dcc5e19cb0f1
+  rusk-bowl.webp           photo-1684081856180-d1ec0662cd0f
+  loaf-cake-glazed.webp    photo-1534353875273-b5887cc1abf5
+  tea-cake.webp            photo-1605466237764-3d8d802c8a8d
+  khari-puff.webp          photo-1682263167429-0dbcf2c1e127
+  bread-wheat.webp         photo-1509440159596-0249088772ff
+  namkeen.webp             photo-1733907502035-9631c6410c44
+  badam-stick.webp         photo-1685397166786-b43234186139
+  butter-biscuit.webp      photo-1600625649542-f668edc636dc
+  fruit-biscotti.webp      photo-1706167754899-36a714b5dc66
+  heart-palmier.webp       photo-1595397351604-cf490cc38bf1
+  production.webp          photo-1645026479149-54f0ae80fb31
+  bakery-racks.webp        photo-1597019018792-f88c3bfbf573
+  port-sunset.webp         photo-1673896493356-6684ede37a7d
+
+Stock photos stand in for product shots and are labelled "representative" on
+the site. Replace them with real pack shots when the client has new photography.
+
+OTHER
+  Globe land outline: Natural Earth 110m (public domain), via world-atlas.
+  Fonts: Fraunces and DM Sans (SIL Open Font License), self-hosted in assets/fonts.
